@@ -1,0 +1,7 @@
+# Render lo detecta solo al crear un "Blueprint" desde el repositorio.
+services:
+  - type: web
+    name: menu-postres
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out

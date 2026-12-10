@@ -1,0 +1,127 @@
+// ─────────────────────────────────────────────────────────────
+//  Todo lo que quieras cambiar está en este archivo.
+// ─────────────────────────────────────────────────────────────
+
+export const restaurante = {
+  // Nombre del "restaurante" (provisional, cámbialo cuando decidas)
+  nombre: "Maison Dulce",
+  subtitulo: "Pastelería de autor",
+  // Para usar un logo real: pon la imagen en /public (ej. /public/logo.png)
+  // y escribe aquí "/logo.png". Si lo dejas en null se muestra el monograma.
+  logo: null,
+  monograma: "MD",
+  ciudad: "Bogotá · Desde 2026",
+};
+
+// Número de WhatsApp con indicativo de país (57 = Colombia), sin + ni espacios
+export const whatsapp = {
+  numero: "573122349074",
+  mensaje: "¡Sí, quiero ser tu novia! 💛",
+};
+
+// Cada postre tiene un nombre corto y elegante, como en una carta de autor.
+// Leídos en orden, los nombres forman el mensaje (campo "frase", que es como
+// se escribe ese pedazo dentro de la oración completa).
+// Fotos: Unsplash (licencia libre). Para usar fotos propias, guárdalas en
+// /public/postres/ y cambia  imagen: "/postres/archivo.jpg".
+const foto = (id) => `https://images.unsplash.com/photo-${id}?w=640&h=640&fit=crop&q=80&auto=format`;
+
+export const secciones = [
+  {
+    titulo: "Para comenzar",
+    postres: [
+      {
+        nombre: "Contigo",
+        frase: "Contigo",
+        plato: "Tarta de fresas",
+        descripcion: "Masa de mantequilla, crema pastelera de vainilla y fresas frescas del día.",
+        precio: "16.000",
+        imagen: foto("1503485838016-53579610c389"),
+      },
+      {
+        nombre: "La vida",
+        frase: "la vida",
+        plato: "Volcán de chocolate",
+        descripcion: "Corazón tibio de chocolate al 70 % con helado artesanal de vainilla.",
+        precio: "19.000",
+        imagen: foto("1673551490812-eaee2e9bf0ef"),
+      },
+      {
+        nombre: "Sabe más dulce",
+        frase: "sabe más dulce.",
+        plato: "Tres leches",
+        descripcion: "Bizcocho esponjoso bañado en tres leches, con frambuesas y arequipe.",
+        precio: "15.000",
+        imagen: foto("1673974798330-23e8f4c9ae05"),
+      },
+    ],
+  },
+  {
+    titulo: "Especialidades de la casa",
+    postres: [
+      {
+        nombre: "Eres la respuesta",
+        frase: "Eres la respuesta",
+        plato: "Tiramisú clásico",
+        descripcion: "Mascarpone, bizcotelas bañadas en café colombiano y cacao amargo.",
+        precio: "18.000",
+        imagen: foto("1571877227200-a0d98ea607e9"),
+      },
+      {
+        nombre: "A mis oraciones",
+        frase: "a mis oraciones,",
+        plato: "Cheesecake de caramelo",
+        descripcion: "Queso crema horneado lentamente, base de galleta y caramelo salado.",
+        precio: "17.000",
+        imagen: foto("1708175313856-8573b2bf8a3a"),
+      },
+      {
+        nombre: "Por eso hoy",
+        frase: "por eso hoy",
+        plato: "Crème brûlée",
+        descripcion: "Crema de vainilla con costra de azúcar caramelizada al momento.",
+        precio: "16.000",
+        imagen: foto("1786229527541-a29d0a99fa38"),
+      },
+    ],
+  },
+  {
+    titulo: "Para terminar",
+    postres: [
+      {
+        nombre: "Quiero",
+        frase: "quiero",
+        plato: "Pavlova de frutos rojos",
+        descripcion: "Merengue crujiente, crema chantilly, frutos rojos y hojas de menta.",
+        precio: "18.000",
+        imagen: foto("1634324040880-63dbf9a4e5ac"),
+      },
+      {
+        nombre: "Preguntarte",
+        frase: "preguntarte",
+        plato: "Macarons de la casa",
+        descripcion: "Seis macarons de frambuesa, pistacho, vainilla y rosa.",
+        precio: "14.000",
+        imagen: foto("1558326567-98ae2405596b"),
+      },
+      {
+        nombre: "Algo especial",
+        frase: "algo especial…",
+        plato: "El postre de la casa",
+        descripcion: "Receta secreta del chef. Se sirve una sola vez en la vida.",
+        precio: "Invitación",
+        imagen: foto("1677256269242-be21ac406799"),
+        especial: true,
+      },
+    ],
+  },
+];
+
+export const final = {
+  intro: "Si lograste leer cada postre en orden, ya sabes lo que mi corazón quiere decirte.",
+  pregunta1: "¿Te gustaría que comencemos juntos un camino lleno de bendiciones?",
+  cita: "…amiga mía, paloma mía, perfecta mía…",
+  citaRef: "Cantares 5:2",
+  pregunta2: "¿Quieres ser mi paloma?",
+  preguntaFinal: "¿Quieres ser mi novia?",
+};
