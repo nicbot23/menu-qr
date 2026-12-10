@@ -15,6 +15,10 @@ Abre http://localhost:3000 (en el celular: usa la IP de tu computador, ej. http:
 
 - **Nombre y logo del restaurante:** `restaurante.nombre`, `subtitulo`, `monograma`.
   Para un logo real, guarda la imagen como `public/logo.png` y pon `logo: "/logo.png"`.
+- **Postre especial:** `postreEspecial` = el nombre del plato que ella va a escoger (ej. `"Tiramisú clásico"`).
+  Ese abre «¿Cómo lo quieres?» y luego los mensajes finales; los demás dicen «aún no está disponible».
+- **Opciones de «¿Cómo lo quieres?»:** `comoLoQuieres.opciones`.
+- **Portada:** textos en `portada`.
 - **Postres:** nombre (fragmento de la frase), plato, descripción y precio.
 - **Fotos:** campo `imagen` de cada postre (ver sección Fotos).
 - **WhatsApp:** `whatsapp.numero` (con 57 delante) y `whatsapp.mensaje`.

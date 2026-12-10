@@ -69,9 +69,9 @@ export default function Final() {
     <section id="final" className="final">
       <div className="final-marco">
         <p className="final-eyebrow">Nota del chef</p>
+        <p className="final-intro">{final.intro}</p>
         <p className="final-frase">{frase}</p>
         <div className="adorno" aria-hidden="true"><span>♥</span></div>
-        <p className="final-intro">{final.intro}</p>
         <p className="final-p1">{final.pregunta1}</p>
         <figure className="cita">
           <blockquote>«{final.cita}»</blockquote>

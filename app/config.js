@@ -111,14 +111,41 @@ export const secciones = [
         descripcion: "Receta secreta del chef. Se sirve una sola vez en la vida.",
         precio: "Invitación",
         imagen: foto("1677256269242-be21ac406799"),
-        especial: true,
+        destacado: true,
       },
     ],
   },
 ];
 
+// ── Portada de la carta ──────────────────────────────────────
+export const portada = {
+  bienvenida: "Bienvenida",
+  texto: "Una selección de postres hechos a mano, pensados para una noche especial.",
+  temporada: "Temporada 2026",
+  boton: "Conoce nuestros postres",
+};
+
+// ── El postre especial ───────────────────────────────────────
+// Escribe aquí el nombre del PLATO (campo "plato") que ella va a escoger.
+// Ese postre abre «¿Cómo lo quieres?» y de ahí los mensajes finales.
+// Todos los demás dicen «aún no está disponible».
+export const postreEspecial = "Volcán de chocolate";
+
+export const comoLoQuieres = {
+  titulo: "¿Cómo lo quieres?",
+  texto: "Excelente elección. Personaliza tu postre:",
+  opciones: [
+    "Tibio, con helado de vainilla",
+    "Para compartir, con dos cucharas",
+    "Con una dosis extra de amor",
+  ],
+  preparando: "El chef está preparando tu pedido…",
+  // Mensaje antes del texto final
+  listo: "Tu postre viene con una nota del chef. Léela con calma.",
+};
+
 export const final = {
-  intro: "Si lograste leer cada postre en orden, ya sabes lo que mi corazón quiere decirte.",
+  intro: "¿Leíste los nombres de los postres en orden? Esconden un mensaje para ti:",
   pregunta1: "¿Te gustaría que comencemos juntos un camino lleno de bendiciones?",
   cita: "…amiga mía, paloma mía, perfecta mía…",
   citaRef: "Cantares 5:2",
