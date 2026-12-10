@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { secciones, postreEspecial } from "../app/config";
+import { secciones, postreEspecial, intentosAntesDeServir } from "../app/config";
 import Pedido from "./Pedido";
 
 const todos = secciones.flatMap((s) => s.postres);
@@ -17,7 +17,7 @@ const avisos = [
 
 export default function Menu() {
   const [aviso, setAviso] = useState(null); // índice del postre no disponible
-  const [pedido, setPedido] = useState(false);
+  const [pedido, setPedido] = useState(null); // índice del postre que se sirve
   const [intentos, setIntentos] = useState(0);
 
   useEffect(() => {
@@ -32,7 +32,7 @@ export default function Menu() {
   }, [aviso]);
 
   const tocar = (i) => {
-    if (i === indiceEspecial) return setPedido(true);
+    if (i === indiceEspecial || intentos >= intentosAntesDeServir) return setPedido(i);
     setAviso(i);
     setIntentos((n) => n + 1);
   };
@@ -81,13 +81,17 @@ export default function Menu() {
             <div className="aviso-foto"><img src={todos[aviso].imagen} alt="" /></div>
             <p className="aviso-eyebrow">{todos[aviso].plato}</p>
             <h4 className="aviso-titulo">Aún no está disponible</h4>
-            <p className="aviso-texto">{avisos[(intentos - 1) % avisos.length]}</p>
+            <p className="aviso-texto">
+              {intentos === intentosAntesDeServir
+                ? "Pero por ser tú, haremos una excepción: el próximo postre que elijas, el chef te lo prepara ✨"
+                : avisos[(intentos - 1) % avisos.length]}
+            </p>
             <button className="btn btn-oro" onClick={() => setAviso(null)}>Elegir otro postre</button>
           </div>
         </div>
       )}
 
-      {pedido && <Pedido postre={todos[indiceEspecial]} onCerrar={() => setPedido(false)} />}
+      {pedido !== null && <Pedido postre={todos[pedido]} onCerrar={() => setPedido(null)} />}
     </>
   );
 }

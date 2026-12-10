@@ -10,7 +10,7 @@ export const restaurante = {
   // y escribe aquí "/logo.png". Si lo dejas en null se muestra el monograma.
   logo: null,
   monograma: "MD",
-  ciudad: "Bogotá · Desde 2026",
+  ciudad: "Pasto · Desde 2026",
 };
 
 // Número de WhatsApp con indicativo de país (57 = Colombia), sin + ni espacios
@@ -130,6 +130,11 @@ export const portada = {
 // Ese postre abre «¿Cómo lo quieres?» y de ahí los mensajes finales.
 // Todos los demás dicen «aún no está disponible».
 export const postreEspecial = "Volcán de chocolate";
+
+// Para que nunca se quede atascada: después de este número de postres
+// «no disponibles», el siguiente que toque (cualquiera) sí se sirve.
+// Pon 0 si quieres que CUALQUIER postre lleve directo a «¿Cómo lo quieres?».
+export const intentosAntesDeServir = 2;
 
 export const comoLoQuieres = {
   titulo: "¿Cómo lo quieres?",

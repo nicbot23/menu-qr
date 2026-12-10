@@ -65,7 +65,7 @@ export default function Carta() {
       <footer className="pie">
         <div className="adorno" aria-hidden="true"><span>❦</span></div>
         <p>{restaurante.nombre} · {restaurante.ciudad}</p>
-        <p className="pie-nota">Precios en pesos colombianos · Hecho con amor</p>
+        <p className="pie-nota">Hecho con amor</p>
       </footer>
     </main>
   );
