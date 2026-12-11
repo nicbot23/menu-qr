@@ -70,12 +70,10 @@ export const secciones = [
       {
         nombre: "A mis oraciones",
         frase: "a mis oraciones,",
-        plato: "Dulce de chilacuán",
-        descripcion: "Chilacuán nariñense cocido a fuego lento en almíbar de panela y canela.",
-        precio: "15.000",
-        // Foto: Crista Castellanos, CC BY-SA 4.0, Wikimedia Commons (crédito en el pie de la carta)
-        imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Chilacuan_papayuela_dulce_colombia_crista_castellanos.jpg/960px-Chilacuan_papayuela_dulce_colombia_crista_castellanos.jpg",
-        encuadre: { posicion: "50% 84%", zoom: 1.3 }, // muestra solo el plato del dulce
+        plato: "Cheesecake de caramelo",
+        descripcion: "Queso crema horneado lentamente, base de galleta y caramelo salado.",
+        precio: "17.000",
+        imagen: foto("1708175313856-8573b2bf8a3a"),
       },
       {
         nombre: "Por eso hoy",
@@ -109,10 +107,12 @@ export const secciones = [
       {
         nombre: "Algo especial",
         frase: "algo especial…",
-        plato: "El postre de la casa",
-        descripcion: "Receta secreta del chef. Se sirve una sola vez en la vida.",
-        precio: "Invitación",
-        imagen: foto("1677256269242-be21ac406799"),
+        plato: "Dulce de chilacuán",
+        descripcion: "La receta de la casa: chilacuán nariñense cocido a fuego lento en almíbar de panela y canela.",
+        precio: "15.000",
+        // Foto: Crista Castellanos, CC BY-SA 4.0, Wikimedia Commons (crédito en el pie de la carta)
+        imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Chilacuan_papayuela_dulce_colombia_crista_castellanos.jpg/960px-Chilacuan_papayuela_dulce_colombia_crista_castellanos.jpg",
+        encuadre: { posicion: "50% 84%", zoom: 1.3 }, // muestra solo el plato del dulce
         destacado: true,
       },
     ],
