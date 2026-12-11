@@ -133,10 +133,6 @@ export const portada = {
 // Todos los demás dicen «aún no está disponible».
 export const postreEspecial = "Dulce de chilacuán";
 
-// Para que nunca se quede atascada: después de este número de postres
-// «no disponibles», el siguiente que toque (cualquiera) sí se sirve.
-// Pon 0 si quieres que CUALQUIER postre lleve directo a «¿Cómo lo quieres?».
-export const intentosAntesDeServir = 2;
 
 export const comoLoQuieres = {
   titulo: "¿Cómo lo quieres?",

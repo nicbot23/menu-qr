@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { secciones, postreEspecial, intentosAntesDeServir, estiloFoto } from "../app/config";
+import { secciones, postreEspecial, estiloFoto } from "../app/config";
 import Pedido from "./Pedido";
 
 const todos = secciones.flatMap((s) => s.postres);
@@ -32,7 +32,7 @@ export default function Menu() {
   }, [aviso]);
 
   const tocar = (i) => {
-    if (i === indiceEspecial || intentos >= intentosAntesDeServir) return setPedido(i);
+    if (i === indiceEspecial) return setPedido(i); // solo el postre especial lleva al final
     setAviso(i);
     setIntentos((n) => n + 1);
   };
@@ -82,9 +82,7 @@ export default function Menu() {
             <p className="aviso-eyebrow">{todos[aviso].plato}</p>
             <h4 className="aviso-titulo">Aún no está disponible</h4>
             <p className="aviso-texto">
-              {intentos === intentosAntesDeServir
-                ? "Pero por ser tú, haremos una excepción: el próximo postre que elijas, el chef te lo prepara ✨"
-                : avisos[(intentos - 1) % avisos.length]}
+              {avisos[(intentos - 1) % avisos.length]}
             </p>
             <button className="btn btn-oro" onClick={() => setAviso(null)}>Elegir otro postre</button>
           </div>
