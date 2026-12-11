@@ -304,3 +304,5 @@ img { display: block; }
 
 .pie-credito { font-size: 10px; color: #6f665d; margin-top: 10px; }
 .pie-credito a { color: inherit; }
+
+.volver { margin-top: 26px; padding: 12px 18px; color: var(--oro-vivo); font-family: var(--f-sans); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; border-bottom: 1px solid var(--linea); }

@@ -40,13 +40,14 @@ export default function Pedido({ postre, onCerrar }) {
           <h3 className="pedido-titulo">{comoLoQuieres.titulo}</h3>
           <p className="aviso-texto">{comoLoQuieres.texto}</p>
           <div className="opciones">
-            {comoLoQuieres.opciones.map((op) => (
+            {[...(postre.opciones || []), comoLoQuieres.opcionSiempre].map((op) => (
               <button key={op} className={`opcion${eleccion === op ? " elegida" : ""}`} onClick={() => elegir(op)}>
                 <span className="opcion-punto" />
                 {op}
               </button>
             ))}
           </div>
+          <button className="volver" onClick={onCerrar}>{comoLoQuieres.volver}</button>
         </div>
       )}
 

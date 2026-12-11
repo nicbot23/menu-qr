@@ -34,6 +34,7 @@ export const secciones = [
         nombre: "Contigo",
         frase: "Contigo",
         plato: "Tarta de fresas",
+        opciones: ["Con extra de chantilly", "Con fresas bañadas en chocolate"],
         descripcion: "Masa de mantequilla, crema pastelera de vainilla y fresas frescas del día.",
         precio: "16.000",
         imagen: foto("1503485838016-53579610c389"),
@@ -42,6 +43,7 @@ export const secciones = [
         nombre: "La vida",
         frase: "la vida",
         plato: "Volcán de chocolate",
+        opciones: ["Tibio, con helado de vainilla", "Con frutos rojos y salsa de chocolate"],
         descripcion: "Corazón tibio de chocolate al 70 % con helado artesanal de vainilla.",
         precio: "19.000",
         imagen: foto("1673551490812-eaee2e9bf0ef"),
@@ -50,6 +52,7 @@ export const secciones = [
         nombre: "Sabe más dulce",
         frase: "sabe más dulce.",
         plato: "Tres leches",
+        opciones: ["Con extra de arequipe", "Bien frío, con canela"],
         descripcion: "Bizcocho esponjoso bañado en tres leches, con frambuesas y arequipe.",
         precio: "15.000",
         imagen: foto("1673974798330-23e8f4c9ae05"),
@@ -63,6 +66,7 @@ export const secciones = [
         nombre: "Eres la respuesta",
         frase: "Eres la respuesta",
         plato: "Tiramisú clásico",
+        opciones: ["Con un shot extra de café", "Con doble capa de cacao"],
         descripcion: "Mascarpone, bizcotelas bañadas en café colombiano y cacao amargo.",
         precio: "18.000",
         imagen: foto("1571877227200-a0d98ea607e9"),
@@ -71,6 +75,7 @@ export const secciones = [
         nombre: "A mis oraciones",
         frase: "a mis oraciones,",
         plato: "Cheesecake de caramelo",
+        opciones: ["Con extra de caramelo salado", "Con frutos rojos"],
         descripcion: "Queso crema horneado lentamente, base de galleta y caramelo salado.",
         precio: "17.000",
         imagen: foto("1708175313856-8573b2bf8a3a"),
@@ -79,6 +84,7 @@ export const secciones = [
         nombre: "Por eso hoy",
         frase: "por eso hoy",
         plato: "Crème brûlée",
+        opciones: ["Con doble costra de caramelo", "Con frutos del bosque"],
         descripcion: "Crema de vainilla con costra de azúcar caramelizada al momento.",
         precio: "16.000",
         imagen: foto("1786229527541-a29d0a99fa38"),
@@ -92,6 +98,7 @@ export const secciones = [
         nombre: "Quiero",
         frase: "quiero",
         plato: "Pavlova de frutos rojos",
+        opciones: ["Con extra de chantilly", "Con más frutos rojos"],
         descripcion: "Merengue crujiente, crema chantilly, frutos rojos y hojas de menta.",
         precio: "18.000",
         imagen: foto("1634324040880-63dbf9a4e5ac"),
@@ -100,6 +107,7 @@ export const secciones = [
         nombre: "Preguntarte",
         frase: "preguntarte",
         plato: "Macarons de la casa",
+        opciones: ["Caja de seis, para compartir", "Solo de frambuesa y rosa"],
         descripcion: "Seis macarons de frambuesa, pistacho, vainilla y rosa.",
         precio: "14.000",
         imagen: foto("1558326567-98ae2405596b"),
@@ -108,6 +116,7 @@ export const secciones = [
         nombre: "Algo especial",
         frase: "algo especial…",
         plato: "Dulce de chilacuán",
+        opciones: ["Con quesillo, como en Pasto", "Bien frío, con su almíbar"],
         descripcion: "La receta de la casa: chilacuán nariñense cocido a fuego lento en almíbar de panela y canela.",
         precio: "15.000",
         // Foto: Crista Castellanos, CC BY-SA 4.0, Wikimedia Commons (crédito en el pie de la carta)
@@ -127,21 +136,13 @@ export const portada = {
   boton: "Conoce nuestros postres",
 };
 
-// ── El postre especial ───────────────────────────────────────
-// Escribe aquí el nombre del PLATO (campo "plato") que ella va a escoger.
-// Ese postre abre «¿Cómo lo quieres?» y de ahí los mensajes finales.
-// Todos los demás dicen «aún no está disponible».
-export const postreEspecial = "Dulce de chilacuán";
-
-
 export const comoLoQuieres = {
   titulo: "¿Cómo lo quieres?",
   texto: "Excelente elección. Personaliza tu postre:",
-  opciones: [
-    "Con quesillo, como en Pasto",
-    "Bien frío, con su almíbar",
-    "Con una dosis extra de amor",
-  ],
+  // Cada postre tiene sus dos opciones (campo "opciones" arriba);
+  // esta se agrega siempre al final de todas:
+  opcionSiempre: "Con una dosis extra de amor",
+  volver: "← Mejor elijo otro postre",
   preparando: "El chef está preparando tu pedido…",
   // Mensaje antes del texto final
   listo: "Tu postre viene con una nota del chef. Léela con calma.",
