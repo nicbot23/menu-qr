@@ -301,3 +301,6 @@ img { display: block; }
 @keyframes girar { to { transform: rotate(360deg); } }
 .listo { margin-bottom: 18px; font-style: italic; }
 .pedido .final { margin-top: 0; }
+
+.pie-credito { font-size: 10px; color: #6f665d; margin-top: 10px; }
+.pie-credito a { color: inherit; }

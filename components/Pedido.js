@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { comoLoQuieres } from "../app/config";
+import { comoLoQuieres, estiloFoto } from "../app/config";
 import Final from "./Final";
 
 // Pantalla completa: ¿Cómo lo quieres? → preparando → mensajes finales
@@ -35,7 +35,7 @@ export default function Pedido({ postre, onCerrar }) {
 
       {etapa === "como" && (
         <div className="pedido-como">
-          <div className="pedido-foto"><img src={postre.imagen} alt={postre.plato} /></div>
+          <div className="pedido-foto"><img src={postre.imagen} alt={postre.plato} style={estiloFoto(postre)} /></div>
           <p className="aviso-eyebrow">{postre.plato}</p>
           <h3 className="pedido-titulo">{comoLoQuieres.titulo}</h3>
           <p className="aviso-texto">{comoLoQuieres.texto}</p>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { secciones, postreEspecial, intentosAntesDeServir } from "../app/config";
+import { secciones, postreEspecial, intentosAntesDeServir, estiloFoto } from "../app/config";
 import Pedido from "./Pedido";
 
 const todos = secciones.flatMap((s) => s.postres);
@@ -55,7 +55,7 @@ export default function Menu() {
                 <li key={i} id={`postre-${i}`} className={`postre${p.destacado ? " especial" : ""}`}>
                   <button type="button" onClick={() => tocar(i)} aria-label={`${p.nombre} – ${p.plato}`}>
                     <div className="postre-img">
-                      <img src={p.imagen} alt={p.plato} loading={i < 3 ? "eager" : "lazy"} />
+                      <img src={p.imagen} alt={p.plato} style={estiloFoto(p)} loading={i < 3 ? "eager" : "lazy"} />
                     </div>
                     <div className="postre-texto">
                       <span className="postre-num">Nº {String(i + 1).padStart(2, "0")}</span>
@@ -78,7 +78,7 @@ export default function Menu() {
         <div className="velo" onClick={() => setAviso(null)}>
           <div className="aviso" role="dialog" aria-modal="true" onClick={(e) => e.stopPropagation()}>
             <button className="cerrar" onClick={() => setAviso(null)} aria-label="Cerrar">×</button>
-            <div className="aviso-foto"><img src={todos[aviso].imagen} alt="" /></div>
+            <div className="aviso-foto"><img src={todos[aviso].imagen} alt="" style={estiloFoto(todos[aviso])} /></div>
             <p className="aviso-eyebrow">{todos[aviso].plato}</p>
             <h4 className="aviso-titulo">Aún no está disponible</h4>
             <p className="aviso-texto">

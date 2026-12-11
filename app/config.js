@@ -70,10 +70,12 @@ export const secciones = [
       {
         nombre: "A mis oraciones",
         frase: "a mis oraciones,",
-        plato: "Cheesecake de caramelo",
-        descripcion: "Queso crema horneado lentamente, base de galleta y caramelo salado.",
-        precio: "17.000",
-        imagen: foto("1708175313856-8573b2bf8a3a"),
+        plato: "Dulce de chilacuán",
+        descripcion: "Chilacuán nariñense cocido a fuego lento en almíbar de panela y canela.",
+        precio: "15.000",
+        // Foto: Crista Castellanos, CC BY-SA 4.0, Wikimedia Commons (crédito en el pie de la carta)
+        imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Chilacuan_papayuela_dulce_colombia_crista_castellanos.jpg/960px-Chilacuan_papayuela_dulce_colombia_crista_castellanos.jpg",
+        encuadre: { posicion: "50% 84%", zoom: 1.3 }, // muestra solo el plato del dulce
       },
       {
         nombre: "Por eso hoy",
@@ -129,7 +131,7 @@ export const portada = {
 // Escribe aquí el nombre del PLATO (campo "plato") que ella va a escoger.
 // Ese postre abre «¿Cómo lo quieres?» y de ahí los mensajes finales.
 // Todos los demás dicen «aún no está disponible».
-export const postreEspecial = "Volcán de chocolate";
+export const postreEspecial = "Dulce de chilacuán";
 
 // Para que nunca se quede atascada: después de este número de postres
 // «no disponibles», el siguiente que toque (cualquiera) sí se sirve.
@@ -140,8 +142,8 @@ export const comoLoQuieres = {
   titulo: "¿Cómo lo quieres?",
   texto: "Excelente elección. Personaliza tu postre:",
   opciones: [
-    "Tibio, con helado de vainilla",
-    "Para compartir, con dos cucharas",
+    "Con quesillo, como en Pasto",
+    "Bien frío, con su almíbar",
     "Con una dosis extra de amor",
   ],
   preparando: "El chef está preparando tu pedido…",
@@ -157,3 +159,9 @@ export const final = {
   pregunta2: "¿Quieres ser mi paloma?",
   preguntaFinal: "¿Quieres ser mi novia?",
 };
+
+// Encuadre opcional de la foto (para recortar fotos verticales)
+export const estiloFoto = (p) =>
+  p.encuadre
+    ? { objectPosition: p.encuadre.posicion, transform: `scale(${p.encuadre.zoom || 1})`, transformOrigin: p.encuadre.posicion }
+    : undefined;

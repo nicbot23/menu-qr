@@ -66,6 +66,10 @@ export default function Carta() {
         <div className="adorno" aria-hidden="true"><span>❦</span></div>
         <p>{restaurante.nombre} · {restaurante.ciudad}</p>
         <p className="pie-nota">Hecho con amor</p>
+        <p className="pie-credito">
+          Foto del dulce de chilacuán: Crista Castellanos ·{" "}
+          <a href="https://commons.wikimedia.org/wiki/File:Chilacuan_papayuela_dulce_colombia_crista_castellanos.jpg">CC BY-SA 4.0</a>
+        </p>
       </footer>
     </main>
   );
