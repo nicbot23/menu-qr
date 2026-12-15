@@ -143,15 +143,15 @@ export const comoLoQuieres = {
   volver: "← Mejor elijo otro postre",
   preparando: "El chef está preparando tu pedido…",
   // Mensaje antes del texto final
-  listo: "Tu postre viene con una nota del chef. Léela con calma.",
+  listo: "Tu postre viene con una nota del chef . Léela con calma.",
 };
 
 export const final = {
-  intro: "¿Leíste los nombres de los postres en orden? Esconden un mensaje para ti:",
+  intro: "¿Leíste los nombres de los postres en orden, María José? Esconden un mensaje para ti:",
   pregunta1: "¿Te gustaría que comencemos juntos un camino lleno de bendiciones?",
   cita: "…amiga mía, paloma mía, perfecta mía…",
   citaRef: "Cantares 5:2",
-  pregunta2: "¿Quieres ser mi paloma?",
+  pregunta2: "¿Quieres ser mi paloma, Maria José?",
   preguntaFinal: "¿Quieres ser mi novia?",
 };
 
