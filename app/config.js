@@ -141,7 +141,7 @@ export const comoLoQuieres = {
   // esta se agrega siempre al final de todas:
   opcionSiempre: "Con una dosis extra de amor",
   volver: "← Mejor elijo otro postre",
-  preparando: "El chef está preparando tu pedido…",
+  preparando: "El chef está preparando tu pedido María José…",
   // Mensaje antes del texto final
   listo: "Tu postre viene con una nota del chef . Léela con calma.",
 };
