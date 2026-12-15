@@ -3,14 +3,13 @@
 // ─────────────────────────────────────────────────────────────
 
 export const restaurante = {
-  // Nombre del "restaurante" (provisional, cámbialo cuando decidas)
-  nombre: "Maison Dulce",
-  subtitulo: "Pastelería de autor",
-  // Para usar un logo real: pon la imagen en /public (ej. /public/logo.png)
-  // y escribe aquí "/logo.png". Si lo dejas en null se muestra el monograma.
+  // El logo se dibuja con las letras del nombre (apiladas de a 2).
+  nombre: "QUON",
+  subtitulo: "Asia",
+  // Para usar el logo real como imagen: pon el archivo en /public (ej. /public/logo.png)
+  // y escribe aquí "/logo.png".
   logo: null,
-  monograma: "MD",
-  ciudad: "Pasto · Desde 2026",
+  ciudad: "Pasto",
 };
 
 // Número de WhatsApp con indicativo de país (57 = Colombia), sin + ni espacios
@@ -130,9 +129,8 @@ export const secciones = [
 
 // ── Portada de la carta ──────────────────────────────────────
 export const portada = {
-  bienvenida: "Bienvenida",
   texto: "Una selección de postres hechos a mano, pensados para una noche especial.",
-  temporada: "Temporada 2026",
+  temporada: "Carta de postres",
   boton: "Conoce nuestros postres",
 };
 

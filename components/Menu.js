@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { secciones, estiloFoto } from "../app/config";
 import Pedido from "./Pedido";
+import { Rotulo } from "./Adornos";
 
 const todos = secciones.flatMap((s) => s.postres);
 export default function Menu() {
@@ -14,11 +15,7 @@ export default function Menu() {
     <>
       {secciones.map((sec) => (
         <section className="seccion" key={sec.titulo}>
-          <h3 className="seccion-titulo">
-            <span className="linea" />
-            {sec.titulo}
-            <span className="linea" />
-          </h3>
+          <Rotulo>{sec.titulo}</Rotulo>
           <ul className="lista">
             {sec.postres.map((p) => {
               n += 1;

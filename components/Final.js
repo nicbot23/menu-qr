@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { final, whatsapp, secciones } from "../app/config";
+import { Ondas, Grulla } from "./Adornos";
 
 const frase = secciones.flatMap((s) => s.postres).map((p) => p.frase).join(" ");
 
@@ -48,7 +49,7 @@ export default function Final() {
     for (let k = 0; k < 40; k++) {
       left = Math.random() * Math.max(z.width - bw, 0);
       top = Math.random() * Math.max(z.height - bh, 0);
-      const choca = !(left + bw < s.left - z.left - 8 || left > s.right - z.left + 8 || top + bh < s.top - z.top - 8 || top > s.bottom - z.top + 8);
+      const choca = !(left + bw < s.left - z.left - 40 || left > s.right - z.left + 40 || top + bh < s.top - z.top - 30 || top > s.bottom - z.top + 30);
       const cerca = pos && Math.abs(left - pos.left) < 50 && Math.abs(top - pos.top) < 30;
       if (!choca && !cerca) break;
     }
@@ -71,7 +72,7 @@ export default function Final() {
         <p className="final-eyebrow">Nota del chef</p>
         <p className="final-intro">{final.intro}</p>
         <p className="final-frase">{frase}</p>
-        <div className="adorno" aria-hidden="true"><span>♥</span></div>
+        <Ondas ancho={160} lineas={4} className="final-ondas" />
         <p className="final-p1">{final.pregunta1}</p>
         <figure className="cita">
           <blockquote>«{final.cita}»</blockquote>
@@ -109,6 +110,7 @@ export default function Final() {
                 <span key={k} style={{ left: `${(k * 53) % 100}%`, animationDelay: `${(k % 6) * 0.25}s`, fontSize: `${14 + (k % 4) * 6}px` }}>♥</span>
               ))}
             </div>
+            <div className="grullas mini" aria-hidden="true"><Grulla /><Grulla espejo /></div>
             <h3 className="pregunta">¡Dijiste que sí!</h3>
             <p className="nota">Ahora mismo te llevo a WhatsApp para que me lo digas…</p>
             <a className="btn btn-oro" href={link}>Enviar mi respuesta 💌</a>
